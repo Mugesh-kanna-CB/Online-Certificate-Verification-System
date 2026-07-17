@@ -95,3 +95,71 @@ body{
     color:#555;
 
 }
+/* Login Page */
+
+.login-container{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#f5f7fb;
+
+}
+
+.login-card{
+
+background:white;
+
+padding:40px;
+
+width:400px;
+
+border-radius:12px;
+
+box-shadow:0px 10px 30px rgba(0,0,0,0.15);
+
+}
+
+.login-card h2{
+
+text-align:center;
+
+margin-bottom:10px;
+
+color:#0d6efd;
+
+}
+
+.login-card p{
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+/* Statistics */
+
+.stats{
+
+    background:#0d6efd;
+    color:white;
+
+}
+
+.stats h2{
+
+    font-size:45px;
+    font-weight:bold;
+
+}
+
+.stats p{
+
+    font-size:18px;
+
+}
